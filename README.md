@@ -58,6 +58,7 @@ Unified proxies that sit in front of many providers behind one OpenAI-compatible
 - **[LiteLLM](https://github.com/BerriAI/litellm)** · OpenAI-compatible proxy for 100+ LLM APIs with virtual keys, spend tracking, budgets, load balancing, and fallback routing · $\textcolor{red}{\textsf{open-core}}$
 - **[LLM Gateway](https://github.com/theopenco/llmgateway)** · TypeScript gateway unifying LLM providers behind one API with usage analytics, caching, and provider key management · $\textcolor{red}{\textsf{open-core}}$ · $\textcolor{red}{\textsf{fiddly setup}}$
 - **[New API](https://github.com/QuantumNous/new-api)** · Actively maintained one-api fork adding a model marketplace, token billing, and OpenAI/Claude/Gemini-compatible endpoints
+- **[Noveum AI Gateway](https://github.com/Noveum/ai-gateway)** · Rust gateway exposing one OpenAI-compatible chat API across OpenAI, Anthropic, Bedrock, Groq and other providers, with streaming, per-request cost accounting, and policy limits; runs as a binary, Docker image, or Cloudflare Worker
 - **[Portkey AI Gateway](https://github.com/Portkey-AI/gateway)** · Fast Node/Bun gateway routing to 1,600+ models with retries, load balancing, virtual keys, and caching; runs via npx · $\textcolor{red}{\textsf{open-core}}$
 
 <a id="model-routers"></a>
