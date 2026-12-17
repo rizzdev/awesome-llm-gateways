@@ -49,6 +49,7 @@ A note in $\textcolor{red}{\textsf{red}}$ marks friction you'll hit before the t
 
 Unified proxies that sit in front of many providers behind one OpenAI-compatible endpoint, handling keys, fallback, routing, caching, and spend.
 
+- **[AI Panel](https://github.com/ai-dashboad/ai-panel)** · Go/Kratos gateway with a React console serving OpenAI- and Anthropic-compatible endpoints over a pool of upstream keys, with failover, per-customer keys and balances, and RPM/TPM limits
 - **[Apache APISIX](https://github.com/apache/apisix)** · Cloud-native API gateway whose built-in ai-proxy plugin routes OpenAI-compatible traffic across LLM providers with rate limiting and logging
 - **[Bifrost](https://github.com/maximhq/bifrost)** · Single-binary Go gateway unifying 1,000+ models behind one OpenAI-compatible API with sub-100µs routing overhead · $\textcolor{red}{\textsf{open-core}}$
 - **[Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway)** · Kubernetes-native LLM gateway built on Envoy handling multi-provider routing, token rate limiting, and failover via CRDs · $\textcolor{red}{\textsf{fiddly setup}}$
