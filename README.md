@@ -51,6 +51,7 @@ Unified proxies that sit in front of many providers behind one OpenAI-compatible
 
 - **[Apache APISIX](https://github.com/apache/apisix)** · Cloud-native API gateway whose built-in ai-proxy plugin routes OpenAI-compatible traffic across LLM providers with rate limiting and logging
 - **[Bifrost](https://github.com/maximhq/bifrost)** · Single-binary Go gateway unifying 1,000+ models behind one OpenAI-compatible API with sub-100µs routing overhead · $\textcolor{red}{\textsf{open-core}}$
+- **[CinnabarGate](https://github.com/Istiak-ahamed/CinnabarGate)** · Local-first OpenAI & Anthropic gateway with 104 providers, AES-256-GCM key vault, multi-key rotation, 7 routing strategies, SQLite analytics, Electron desktop app, CLI, TypeScript SDK, and 21 coding agent auto-configurators
 - **[Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway)** · Kubernetes-native LLM gateway built on Envoy handling multi-provider routing, token rate limiting, and failover via CRDs · $\textcolor{red}{\textsf{fiddly setup}}$
 - **[Helicone](https://github.com/Helicone/helicone)** · Drop-in OpenAI-compatible proxy for logging, caching, cost tracking, and rate limiting, with full self-host feature parity · $\textcolor{red}{\textsf{slowing down}}$
 - **[Higress](https://github.com/higress-group/higress)** · Istio/Envoy-based API gateway with native AI plugins for multi-provider LLM routing, rate limiting, and MCP hosting
