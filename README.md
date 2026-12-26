@@ -59,6 +59,7 @@ Unified proxies that sit in front of many providers behind one OpenAI-compatible
 - **[LLM Gateway](https://github.com/theopenco/llmgateway)** · TypeScript gateway unifying LLM providers behind one API with usage analytics, caching, and provider key management · $\textcolor{red}{\textsf{open-core}}$ · $\textcolor{red}{\textsf{fiddly setup}}$
 - **[New API](https://github.com/QuantumNous/new-api)** · Actively maintained one-api fork adding a model marketplace, token billing, and OpenAI/Claude/Gemini-compatible endpoints
 - **[Portkey AI Gateway](https://github.com/Portkey-AI/gateway)** · Fast Node/Bun gateway routing to 1,600+ models with retries, load balancing, virtual keys, and caching; runs via npx · $\textcolor{red}{\textsf{open-core}}$
+- **[RK Gateway](https://github.com/ReiKappel/rk-gateway)** · Self-hosted FastAPI + Next.js AI gateway with OpenAI and Anthropic SSE streaming (Claude Code ready), semantic auto-routing, Redis response cache, agent loop guard, and per-key USD budgets · $\textcolor{red}{\textsf{open-core}}$
 
 <a id="model-routers"></a>
 ## 🧭 Model Routers
